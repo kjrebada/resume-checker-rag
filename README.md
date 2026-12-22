@@ -20,3 +20,4 @@ Chat Model/LLM = qwen3:4b-instruct
 2. uv init .
 3. uv add requests numpy
 4. uv run python rag.py
+5. example question - how many days for annual leave?
