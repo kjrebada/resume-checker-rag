@@ -1,18 +1,15 @@
-# This is an example use of RAG, following Tech with Tim tutorial - How to Build RAG From Scratch in 50 lines of Python (<https://www.youtube.com/watch?v=f9uAG3AQGWM>)
+# Resume Checker RAG
 
-## Resume Checker RAG
+*Inspired by Tech With Tim's tutorial: [How to Build RAG From Scratch in 50 lines of Python](https://www.youtube.com/watch?v=f9uAG3AQGWM).*
 
 `resume-checker-rag.py` is a local Retrieval-Augmented Generation (RAG) script that lets you ask natural-language questions about candidate resumes stored in `docs/` as `.docx` or `.pdf` files. It extracts text using `python-docx` and `pypdf`, indexes each resume as a labeled embedding vector with Ollama (`nomic-embed-text`), retrieves the most relevant candidates via cosine similarity, and generates grounded answers using a local LLM (`qwen3:4b-instruct`)—keeping all resume data on your machine.
 
 ## STEPS
 
-**Step 0** - Models - Get an embedding model and a chat model running locally
-Use Ollama
+**Step 0 - Models** — Get an embedding model and a chat model running locally using **Ollama** (a tool for downloading and running open-source AI models locally, with no cloud API keys, usage fees, or data leaving your computer):
 
-- Ollama is a tool for downloading and running open-source AI models locally on your own machine (no cloud API keys, usage fees, or data leaving your computer).
-
-Embedding Model = nomic-embed-text
-Chat Model/LLM = qwen3:4b-instruct
+- **Embedding Model**: `nomic-embed-text`
+- **Chat Model / LLM**: `qwen3:4b-instruct`
 
 **Step 1** - Chunk - Split the documents into small pieces
 
