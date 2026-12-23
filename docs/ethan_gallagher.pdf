@@ -1,0 +1,92 @@
+%PDF-1.4
+%ту╧╙
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [7 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Oblique /Encoding /WinAnsiEncoding >>
+endobj
+6 0 obj
+<< /Length 5432 >>
+stream
+BT /F2 20.0 Tf 0.118 0.227 0.373 rg 1 0 0 1 46.00 746.00 Tm (Ethan Gallagher) Tj ET
+BT /F2 11.0 Tf 0.278 0.333 0.412 rg 1 0 0 1 46.00 730.00 Tm (Full Stack Developer) Tj ET
+BT /F1 8.5 Tf 0.392 0.455 0.545 rg 1 0 0 1 46.00 716.00 Tm (ethan.gallagher@example.com  |  +61 417 773 459  |  Hobart, TAS, Australia  |  linkedin.com/in/ethan-gallagher) Tj ET
+0.118 0.227 0.373 RG 1.40 w 46.00 709.00 m 566.00 709.00 l S
+BT /F2 9.5 Tf 0.118 0.227 0.373 rg 1 0 0 1 46.00 686.00 Tm (PROFESSIONAL SUMMARY) Tj ET
+0.796 0.835 0.882 RG 0.60 w 46.00 682.00 m 566.00 682.00 l S
+BT /F1 9.2 Tf 0.122 0.161 0.216 rg 1 0 0 1 46.00 669.00 Tm (Product-focused Full Stack Developer with 6 years of experience building scalable web applications using TypeScript, React,) Tj ET
+BT /F1 9.2 Tf 0.122 0.161 0.216 rg 1 0 0 1 46.00 656.20 Tm (Next.js, Node.js, and PostgreSQL. Strong track record improving API latency, shipping accessible UI systems, and) Tj ET
+BT /F1 9.2 Tf 0.122 0.161 0.216 rg 1 0 0 1 46.00 643.40 Tm (collaborating closely with design and product teams in agile environments.) Tj ET
+BT /F2 9.5 Tf 0.118 0.227 0.373 rg 1 0 0 1 46.00 617.60 Tm (EXPERIENCE) Tj ET
+0.796 0.835 0.882 RG 0.60 w 46.00 613.60 m 566.00 613.60 l S
+BT /F2 9.8 Tf 0.067 0.094 0.153 rg 1 0 0 1 46.00 598.60 Tm (Senior Full Stack Developer Ч HarbourPay Technologies) Tj ET
+BT /F3 8.6 Tf 0.278 0.333 0.412 rg 1 0 0 1 471.03 598.60 Tm (2023 Ц Present  |  Hybrid) Tj ET
+BT /F2 9.0 Tf 0.118 0.227 0.373 rg 1 0 0 1 48.00 585.60 Tm (Х) Tj ET
+BT /F1 9.0 Tf 0.122 0.161 0.216 rg 1 0 0 1 58.00 585.60 Tm (Led the rebuild of a merchant onboarding portal in Next.js, TypeScript, and GraphQL, reducing average onboarding completion) Tj ET
+BT /F1 9.0 Tf 0.122 0.161 0.216 rg 1 0 0 1 58.00 573.50 Tm (time from 14 minutes to 6 minutes.) Tj ET
+BT /F2 9.0 Tf 0.118 0.227 0.373 rg 1 0 0 1 48.00 559.60 Tm (Х) Tj ET
+BT /F1 9.0 Tf 0.122 0.161 0.216 rg 1 0 0 1 58.00 559.60 Tm (Optimized high-volume PostgreSQL billing queries and added Redis caching, lowering p95 API latency from 620 ms to 145 ms) Tj ET
+BT /F1 9.0 Tf 0.122 0.161 0.216 rg 1 0 0 1 58.00 547.50 Tm (across 1.2M daily requests.) Tj ET
+BT /F2 9.0 Tf 0.118 0.227 0.373 rg 1 0 0 1 48.00 533.60 Tm (Х) Tj ET
+BT /F1 9.0 Tf 0.122 0.161 0.216 rg 1 0 0 1 58.00 533.60 Tm (Mentored three junior developers through structured code reviews, pairing sessions, and automated Playwright end-to-end) Tj ET
+BT /F1 9.0 Tf 0.122 0.161 0.216 rg 1 0 0 1 58.00 521.50 Tm (testing in GitHub Actions.) Tj ET
+BT /F2 9.8 Tf 0.067 0.094 0.153 rg 1 0 0 1 46.00 501.60 Tm (Full Stack Developer Ч CloudCart Retail Systems) Tj ET
+BT /F3 8.6 Tf 0.278 0.333 0.412 rg 1 0 0 1 478.67 501.60 Tm (2020 Ц 2023  |  On-site) Tj ET
+BT /F2 9.0 Tf 0.118 0.227 0.373 rg 1 0 0 1 48.00 488.60 Tm (Х) Tj ET
+BT /F1 9.0 Tf 0.122 0.161 0.216 rg 1 0 0 1 58.00 488.60 Tm (Built real-time inventory synchronization microservices in Node.js \(Express\) and RabbitMQ connecting 45+ retail stores with an) Tj ET
+BT /F1 9.0 Tf 0.122 0.161 0.216 rg 1 0 0 1 58.00 476.50 Tm (online storefront.) Tj ET
+BT /F2 9.0 Tf 0.118 0.227 0.373 rg 1 0 0 1 48.00 462.60 Tm (Х) Tj ET
+BT /F1 9.0 Tf 0.122 0.161 0.216 rg 1 0 0 1 58.00 462.60 Tm (Developed a reusable React + Tailwind CSS component library achieving WCAG 2.1 AA compliance and cutting front-end) Tj ET
+BT /F1 9.0 Tf 0.122 0.161 0.216 rg 1 0 0 1 58.00 450.50 Tm (feature delivery time by 30%.) Tj ET
+BT /F2 9.0 Tf 0.118 0.227 0.373 rg 1 0 0 1 48.00 436.60 Tm (Х) Tj ET
+BT /F1 9.0 Tf 0.122 0.161 0.216 rg 1 0 0 1 58.00 436.60 Tm (Integrated Stripe Webhooks and OAuth2 SSO for B2B wholesale customers, supporting $18M in annual gross transaction) Tj ET
+BT /F1 9.0 Tf 0.122 0.161 0.216 rg 1 0 0 1 58.00 424.50 Tm (volume.) Tj ET
+BT /F2 9.5 Tf 0.118 0.227 0.373 rg 1 0 0 1 46.00 393.60 Tm (TECHNICAL SKILLS) Tj ET
+0.796 0.835 0.882 RG 0.60 w 46.00 389.60 m 566.00 389.60 l S
+BT /F2 9.0 Tf 0.067 0.094 0.153 rg 1 0 0 1 46.00 376.60 Tm (Frontend: ) Tj ET
+BT /F1 9.0 Tf 0.122 0.161 0.216 rg 1 0 0 1 93.42 376.60 Tm (TypeScript, React, Next.js, Tailwind CSS, HTML5, CSS3, Playwright) Tj ET
+BT /F2 9.0 Tf 0.067 0.094 0.153 rg 1 0 0 1 46.00 362.60 Tm (Backend: ) Tj ET
+BT /F1 9.0 Tf 0.122 0.161 0.216 rg 1 0 0 1 92.33 362.60 Tm (Node.js, Express, GraphQL, REST APIs, Python \(FastAPI\), Prisma) Tj ET
+BT /F2 9.0 Tf 0.067 0.094 0.153 rg 1 0 0 1 46.00 348.60 Tm (Data & Cloud: ) Tj ET
+BT /F1 9.0 Tf 0.122 0.161 0.216 rg 1 0 0 1 112.59 348.60 Tm (PostgreSQL, Redis, MongoDB, RabbitMQ, Docker, AWS \(ECS, S3, RDS\)) Tj ET
+BT /F2 9.0 Tf 0.067 0.094 0.153 rg 1 0 0 1 46.00 334.60 Tm (Tooling: ) Tj ET
+BT /F1 9.0 Tf 0.122 0.161 0.216 rg 1 0 0 1 86.29 334.60 Tm (Git, GitHub Actions, Datadog, Sentry, Jira) Tj ET
+BT /F2 9.5 Tf 0.118 0.227 0.373 rg 1 0 0 1 46.00 307.60 Tm (EDUCATION) Tj ET
+0.796 0.835 0.882 RG 0.60 w 46.00 303.60 m 566.00 303.60 l S
+BT /F2 9.1 Tf 0.067 0.094 0.153 rg 1 0 0 1 46.00 290.60 Tm (Bachelor of Computer Science) Tj ET
+BT /F1 9.1 Tf 0.122 0.161 0.216 rg 1 0 0 1 183.63 290.60 Tm ( Ч University of New South Wales) Tj ET
+BT /F3 8.6 Tf 0.278 0.333 0.412 rg 1 0 0 1 518.18 290.60 Tm (2016 Ц 2019) Tj ET
+BT /F2 9.5 Tf 0.118 0.227 0.373 rg 1 0 0 1 46.00 264.10 Tm (CERTIFICATIONS) Tj ET
+0.796 0.835 0.882 RG 0.60 w 46.00 260.10 m 566.00 260.10 l S
+BT /F2 9.0 Tf 0.118 0.227 0.373 rg 1 0 0 1 48.00 247.10 Tm (Х) Tj ET
+BT /F1 9.0 Tf 0.122 0.161 0.216 rg 1 0 0 1 58.00 247.10 Tm (AWS Certified Developer Ц Associate \(2023\)) Tj ET
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 6 0 R >>
+endobj
+xref
+0 8
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000121 00000 n 
+0000000218 00000 n 
+0000000320 00000 n 
+0000000425 00000 n 
+0000005908 00000 n 
+trailer
+<< /Size 8 /Root 1 0 R >>
+startxref
+6054
+%%EOF

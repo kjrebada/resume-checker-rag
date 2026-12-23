@@ -1,0 +1,89 @@
+%PDF-1.4
+%ту╧╙
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [7 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Oblique /Encoding /WinAnsiEncoding >>
+endobj
+6 0 obj
+<< /Length 5071 >>
+stream
+BT /F2 20.0 Tf 0.118 0.227 0.373 rg 1 0 0 1 46.00 746.00 Tm (Sofia Morales) Tj ET
+BT /F2 11.0 Tf 0.278 0.333 0.412 rg 1 0 0 1 46.00 730.00 Tm (DevOps Engineer) Tj ET
+BT /F1 8.5 Tf 0.392 0.455 0.545 rg 1 0 0 1 46.00 716.00 Tm (sofia.morales@example.com  |  +61 403 551 872  |  Brisbane, QLD, Australia  |  linkedin.com/in/sofia-morales) Tj ET
+0.118 0.227 0.373 RG 1.40 w 46.00 709.00 m 566.00 709.00 l S
+BT /F2 9.5 Tf 0.118 0.227 0.373 rg 1 0 0 1 46.00 686.00 Tm (PROFESSIONAL SUMMARY) Tj ET
+0.796 0.835 0.882 RG 0.60 w 46.00 682.00 m 566.00 682.00 l S
+BT /F1 9.2 Tf 0.122 0.161 0.216 rg 1 0 0 1 46.00 669.00 Tm (Platform and DevOps Engineer with 6 years of experience spanning Azure, GCP, and hybrid Linux environments. Specialized) Tj ET
+BT /F1 9.2 Tf 0.122 0.161 0.216 rg 1 0 0 1 46.00 656.20 Tm (in infrastructure as code, release automation, disaster recovery drills, and building self-service internal developer platforms.) Tj ET
+BT /F2 9.5 Tf 0.118 0.227 0.373 rg 1 0 0 1 46.00 630.40 Tm (EXPERIENCE) Tj ET
+0.796 0.835 0.882 RG 0.60 w 46.00 626.40 m 566.00 626.40 l S
+BT /F2 9.8 Tf 0.067 0.094 0.153 rg 1 0 0 1 46.00 611.40 Tm (Platform / DevOps Engineer Ч Pacific Health Systems) Tj ET
+BT /F3 8.6 Tf 0.278 0.333 0.412 rg 1 0 0 1 471.03 611.40 Tm (2021 Ц Present  |  Hybrid) Tj ET
+BT /F2 9.0 Tf 0.118 0.227 0.373 rg 1 0 0 1 48.00 598.40 Tm (Х) Tj ET
+BT /F1 9.0 Tf 0.122 0.161 0.216 rg 1 0 0 1 58.00 598.40 Tm (Designed an internal developer platform on Azure AKS and Backstage, enabling 12 product squads to self-provision compliant) Tj ET
+BT /F1 9.0 Tf 0.122 0.161 0.216 rg 1 0 0 1 58.00 586.30 Tm (environments in under 10 minutes.) Tj ET
+BT /F2 9.0 Tf 0.118 0.227 0.373 rg 1 0 0 1 48.00 572.40 Tm (Х) Tj ET
+BT /F1 9.0 Tf 0.122 0.161 0.216 rg 1 0 0 1 58.00 572.40 Tm (Established automated cross-region disaster recovery runbooks and quarterly chaos drills, reducing measured RTO from 6) Tj ET
+BT /F1 9.0 Tf 0.122 0.161 0.216 rg 1 0 0 1 58.00 560.30 Tm (hours to 35 minutes.) Tj ET
+BT /F2 9.0 Tf 0.118 0.227 0.373 rg 1 0 0 1 48.00 546.40 Tm (Х) Tj ET
+BT /F1 9.0 Tf 0.122 0.161 0.216 rg 1 0 0 1 58.00 546.40 Tm (Standardized Bicep and Terraform modules enforcing private endpoints, customer-managed encryption keys, and CIS) Tj ET
+BT /F1 9.0 Tf 0.122 0.161 0.216 rg 1 0 0 1 58.00 534.30 Tm (benchmark hardening.) Tj ET
+BT /F2 9.8 Tf 0.067 0.094 0.153 rg 1 0 0 1 46.00 514.40 Tm (Systems & Build Engineer Ч Southern Cross Media Tech) Tj ET
+BT /F3 8.6 Tf 0.278 0.333 0.412 rg 1 0 0 1 478.67 514.40 Tm (2019 Ц 2021  |  On-site) Tj ET
+BT /F2 9.0 Tf 0.118 0.227 0.373 rg 1 0 0 1 48.00 501.40 Tm (Х) Tj ET
+BT /F1 9.0 Tf 0.122 0.161 0.216 rg 1 0 0 1 58.00 501.40 Tm (Replaced brittle Jenkins freestyle jobs with declarative Azure Pipelines and ephemeral build agents, cutting CI queue times by) Tj ET
+BT /F1 9.0 Tf 0.122 0.161 0.216 rg 1 0 0 1 58.00 489.30 Tm (65%.) Tj ET
+BT /F2 9.0 Tf 0.118 0.227 0.373 rg 1 0 0 1 48.00 475.40 Tm (Х) Tj ET
+BT /F1 9.0 Tf 0.122 0.161 0.216 rg 1 0 0 1 58.00 475.40 Tm (Administered Nginx, Cloudflare WAF, and automated Let's Encrypt certificate lifecycle for 60+ public web properties.) Tj ET
+BT /F2 9.5 Tf 0.118 0.227 0.373 rg 1 0 0 1 46.00 444.50 Tm (TECHNICAL SKILLS) Tj ET
+0.796 0.835 0.882 RG 0.60 w 46.00 440.50 m 566.00 440.50 l S
+BT /F2 9.0 Tf 0.067 0.094 0.153 rg 1 0 0 1 46.00 427.50 Tm (Cloud: ) Tj ET
+BT /F1 9.0 Tf 0.122 0.161 0.216 rg 1 0 0 1 79.72 427.50 Tm (Microsoft Azure \(AKS, Entra ID, App Service, Key Vault\), GCP \(GKE, Cloud Build\)) Tj ET
+BT /F2 9.0 Tf 0.067 0.094 0.153 rg 1 0 0 1 46.00 413.50 Tm (Automation: ) Tj ET
+BT /F1 9.0 Tf 0.122 0.161 0.216 rg 1 0 0 1 103.83 413.50 Tm (Terraform, Bicep, Python, Bash, PowerShell, Ansible) Tj ET
+BT /F2 9.0 Tf 0.067 0.094 0.153 rg 1 0 0 1 46.00 399.50 Tm (CI/CD & Platform: ) Tj ET
+BT /F1 9.0 Tf 0.122 0.161 0.216 rg 1 0 0 1 129.55 399.50 Tm (Azure DevOps, GitHub Actions, Backstage, Flux CD, Docker, Jenkins) Tj ET
+BT /F2 9.0 Tf 0.067 0.094 0.153 rg 1 0 0 1 46.00 385.50 Tm (Networking & Sec: ) Tj ET
+BT /F1 9.0 Tf 0.122 0.161 0.216 rg 1 0 0 1 132.30 385.50 Tm (Cloudflare WAF, Nginx, WireGuard, TLS/PKI, ELK Stack, Grafana) Tj ET
+BT /F2 9.5 Tf 0.118 0.227 0.373 rg 1 0 0 1 46.00 358.50 Tm (EDUCATION) Tj ET
+0.796 0.835 0.882 RG 0.60 w 46.00 354.50 m 566.00 354.50 l S
+BT /F2 9.1 Tf 0.067 0.094 0.153 rg 1 0 0 1 46.00 341.50 Tm (Bachelor of Science \(Computer Science\)) Tj ET
+BT /F1 9.1 Tf 0.122 0.161 0.216 rg 1 0 0 1 228.48 341.50 Tm ( Ч University of Auckland) Tj ET
+BT /F3 8.6 Tf 0.278 0.333 0.412 rg 1 0 0 1 518.18 341.50 Tm (2015 Ц 2018) Tj ET
+BT /F2 9.5 Tf 0.118 0.227 0.373 rg 1 0 0 1 46.00 315.00 Tm (CERTIFICATIONS) Tj ET
+0.796 0.835 0.882 RG 0.60 w 46.00 311.00 m 566.00 311.00 l S
+BT /F2 9.0 Tf 0.118 0.227 0.373 rg 1 0 0 1 48.00 298.00 Tm (Х) Tj ET
+BT /F1 9.0 Tf 0.122 0.161 0.216 rg 1 0 0 1 58.00 298.00 Tm (Microsoft Certified: DevOps Engineer Expert \(2023\)) Tj ET
+BT /F2 9.0 Tf 0.118 0.227 0.373 rg 1 0 0 1 48.00 285.00 Tm (Х) Tj ET
+BT /F1 9.0 Tf 0.122 0.161 0.216 rg 1 0 0 1 58.00 285.00 Tm (HashiCorp Certified: Terraform Associate \(2022\)) Tj ET
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 6 0 R >>
+endobj
+xref
+0 8
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000121 00000 n 
+0000000218 00000 n 
+0000000320 00000 n 
+0000000425 00000 n 
+0000005547 00000 n 
+trailer
+<< /Size 8 /Root 1 0 R >>
+startxref
+5693
+%%EOF

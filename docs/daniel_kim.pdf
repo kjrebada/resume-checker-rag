@@ -1,0 +1,91 @@
+%PDF-1.4
+%ту╧╙
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [7 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Oblique /Encoding /WinAnsiEncoding >>
+endobj
+6 0 obj
+<< /Length 5189 >>
+stream
+BT /F2 20.0 Tf 0.118 0.227 0.373 rg 1 0 0 1 46.00 746.00 Tm (Daniel Kim) Tj ET
+BT /F2 11.0 Tf 0.278 0.333 0.412 rg 1 0 0 1 46.00 730.00 Tm (Full Stack Developer) Tj ET
+BT /F1 8.5 Tf 0.392 0.455 0.545 rg 1 0 0 1 46.00 716.00 Tm (daniel.kim@example.com  |  +64 21 843 119  |  Auckland, New Zealand  |  linkedin.com/in/daniel-kim) Tj ET
+0.118 0.227 0.373 RG 1.40 w 46.00 709.00 m 566.00 709.00 l S
+BT /F2 9.5 Tf 0.118 0.227 0.373 rg 1 0 0 1 46.00 686.00 Tm (PROFESSIONAL SUMMARY) Tj ET
+0.796 0.835 0.882 RG 0.60 w 46.00 682.00 m 566.00 682.00 l S
+BT /F1 9.2 Tf 0.122 0.161 0.216 rg 1 0 0 1 46.00 669.00 Tm (Versatile Full Stack Developer with 5 years of experience delivering data-rich SaaS platforms using Python \(Django/FastAPI\),) Tj ET
+BT /F1 9.2 Tf 0.122 0.161 0.216 rg 1 0 0 1 46.00 656.20 Tm (Vue.js, React, and PostgreSQL. Passionate about clean architecture, automated testing, and turning ambiguous customer) Tj ET
+BT /F1 9.2 Tf 0.122 0.161 0.216 rg 1 0 0 1 46.00 643.40 Tm (needs into reliable production software.) Tj ET
+BT /F2 9.5 Tf 0.118 0.227 0.373 rg 1 0 0 1 46.00 617.60 Tm (EXPERIENCE) Tj ET
+0.796 0.835 0.882 RG 0.60 w 46.00 613.60 m 566.00 613.60 l S
+BT /F2 9.8 Tf 0.067 0.094 0.153 rg 1 0 0 1 46.00 598.60 Tm (Full Stack Engineer Ч BrightGrid Energy) Tj ET
+BT /F3 8.6 Tf 0.278 0.333 0.412 rg 1 0 0 1 465.77 598.60 Tm (2022 Ц Present  |  Remote) Tj ET
+BT /F2 9.0 Tf 0.118 0.227 0.373 rg 1 0 0 1 48.00 585.60 Tm (Х) Tj ET
+BT /F1 9.0 Tf 0.122 0.161 0.216 rg 1 0 0 1 58.00 585.60 Tm (Architected and built a solar telemetry dashboard using Vue 3, TypeScript, and FastAPI that visualizes live readings from) Tj ET
+BT /F1 9.0 Tf 0.122 0.161 0.216 rg 1 0 0 1 58.00 573.50 Tm (32,000+ smart inverters.) Tj ET
+BT /F2 9.0 Tf 0.118 0.227 0.373 rg 1 0 0 1 48.00 559.60 Tm (Х) Tj ET
+BT /F1 9.0 Tf 0.122 0.161 0.216 rg 1 0 0 1 58.00 559.60 Tm (Designed TimescaleDB retention and continuous aggregation policies, shrinking storage costs by 42% while speeding up) Tj ET
+BT /F1 9.0 Tf 0.122 0.161 0.216 rg 1 0 0 1 58.00 547.50 Tm (annual usage exports by 5x.) Tj ET
+BT /F2 9.0 Tf 0.118 0.227 0.373 rg 1 0 0 1 48.00 533.60 Tm (Х) Tj ET
+BT /F1 9.0 Tf 0.122 0.161 0.216 rg 1 0 0 1 58.00 533.60 Tm (Introduced pytest contract testing and OpenAPI schema generation, eliminating integration regressions between web and) Tj ET
+BT /F1 9.0 Tf 0.122 0.161 0.216 rg 1 0 0 1 58.00 521.50 Tm (mobile clients.) Tj ET
+BT /F2 9.8 Tf 0.067 0.094 0.153 rg 1 0 0 1 46.00 501.60 Tm (Software Developer Ч CivicFlow Digital) Tj ET
+BT /F3 8.6 Tf 0.278 0.333 0.412 rg 1 0 0 1 481.54 501.60 Tm (2019 Ц 2022  |  Hybrid) Tj ET
+BT /F2 9.0 Tf 0.118 0.227 0.373 rg 1 0 0 1 48.00 488.60 Tm (Х) Tj ET
+BT /F1 9.0 Tf 0.122 0.161 0.216 rg 1 0 0 1 58.00 488.60 Tm (Maintained and extended a Django REST Framework case-management system serving 80,000 monthly citizens across local) Tj ET
+BT /F1 9.0 Tf 0.122 0.161 0.216 rg 1 0 0 1 58.00 476.50 Tm (council services.) Tj ET
+BT /F2 9.0 Tf 0.118 0.227 0.373 rg 1 0 0 1 48.00 462.60 Tm (Х) Tj ET
+BT /F1 9.0 Tf 0.122 0.161 0.216 rg 1 0 0 1 58.00 462.60 Tm (Implemented role-based access control \(RBAC\) and full audit logging to satisfy government privacy and security compliance) Tj ET
+BT /F1 9.0 Tf 0.122 0.161 0.216 rg 1 0 0 1 58.00 450.50 Tm (reviews.) Tj ET
+BT /F2 9.0 Tf 0.118 0.227 0.373 rg 1 0 0 1 48.00 436.60 Tm (Х) Tj ET
+BT /F1 9.0 Tf 0.122 0.161 0.216 rg 1 0 0 1 58.00 436.60 Tm (Migrated legacy jQuery forms to React, boosting mobile form completion rates by 24%.) Tj ET
+BT /F2 9.5 Tf 0.118 0.227 0.373 rg 1 0 0 1 46.00 405.70 Tm (TECHNICAL SKILLS) Tj ET
+0.796 0.835 0.882 RG 0.60 w 46.00 401.70 m 566.00 401.70 l S
+BT /F2 9.0 Tf 0.067 0.094 0.153 rg 1 0 0 1 46.00 388.70 Tm (Languages: ) Tj ET
+BT /F1 9.0 Tf 0.122 0.161 0.216 rg 1 0 0 1 102.74 388.70 Tm (Python, TypeScript, JavaScript, SQL, Go \(basic\)) Tj ET
+BT /F2 9.0 Tf 0.067 0.094 0.153 rg 1 0 0 1 46.00 374.70 Tm (Frameworks: ) Tj ET
+BT /F1 9.0 Tf 0.122 0.161 0.216 rg 1 0 0 1 108.18 374.70 Tm (Django, FastAPI, React, Vue 3, Node.js, SQLAlchemy) Tj ET
+BT /F2 9.0 Tf 0.067 0.094 0.153 rg 1 0 0 1 46.00 360.70 Tm (Databases: ) Tj ET
+BT /F1 9.0 Tf 0.122 0.161 0.216 rg 1 0 0 1 101.09 360.70 Tm (PostgreSQL, TimescaleDB, SQLite, Redis, Elasticsearch) Tj ET
+BT /F2 9.0 Tf 0.067 0.094 0.153 rg 1 0 0 1 46.00 346.70 Tm (DevOps & Testing: ) Tj ET
+BT /F1 9.0 Tf 0.122 0.161 0.216 rg 1 0 0 1 133.94 346.70 Tm (Docker, Linux, GitLab CI, pytest, Jest, Cypress, GCP Cloud Run) Tj ET
+BT /F2 9.5 Tf 0.118 0.227 0.373 rg 1 0 0 1 46.00 319.70 Tm (EDUCATION) Tj ET
+0.796 0.835 0.882 RG 0.60 w 46.00 315.70 m 566.00 315.70 l S
+BT /F2 9.1 Tf 0.067 0.094 0.153 rg 1 0 0 1 46.00 302.70 Tm (Bachelor of Software Engineering) Tj ET
+BT /F1 9.1 Tf 0.122 0.161 0.216 rg 1 0 0 1 196.93 302.70 Tm ( Ч Monash University) Tj ET
+BT /F3 8.6 Tf 0.278 0.333 0.412 rg 1 0 0 1 518.18 302.70 Tm (2015 Ц 2018) Tj ET
+BT /F2 9.5 Tf 0.118 0.227 0.373 rg 1 0 0 1 46.00 276.20 Tm (CERTIFICATIONS) Tj ET
+0.796 0.835 0.882 RG 0.60 w 46.00 272.20 m 566.00 272.20 l S
+BT /F2 9.0 Tf 0.118 0.227 0.373 rg 1 0 0 1 48.00 259.20 Tm (Х) Tj ET
+BT /F1 9.0 Tf 0.122 0.161 0.216 rg 1 0 0 1 58.00 259.20 Tm (MongoDB Certified Developer Associate \(2022\)) Tj ET
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 6 0 R >>
+endobj
+xref
+0 8
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000121 00000 n 
+0000000218 00000 n 
+0000000320 00000 n 
+0000000425 00000 n 
+0000005665 00000 n 
+trailer
+<< /Size 8 /Root 1 0 R >>
+startxref
+5811
+%%EOF

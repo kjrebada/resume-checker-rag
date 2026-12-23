@@ -1,0 +1,89 @@
+%PDF-1.4
+%ту╧╙
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [7 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Oblique /Encoding /WinAnsiEncoding >>
+endobj
+6 0 obj
+<< /Length 5227 >>
+stream
+BT /F2 20.0 Tf 0.118 0.227 0.373 rg 1 0 0 1 46.00 746.00 Tm (Aisha Rahman) Tj ET
+BT /F2 11.0 Tf 0.278 0.333 0.412 rg 1 0 0 1 46.00 730.00 Tm (Solutions Architect) Tj ET
+BT /F1 8.5 Tf 0.392 0.455 0.545 rg 1 0 0 1 46.00 716.00 Tm (aisha.rahman@example.com  |  +65 9182 4407  |  Singapore  |  linkedin.com/in/aisha-rahman) Tj ET
+0.118 0.227 0.373 RG 1.40 w 46.00 709.00 m 566.00 709.00 l S
+BT /F2 9.5 Tf 0.118 0.227 0.373 rg 1 0 0 1 46.00 686.00 Tm (PROFESSIONAL SUMMARY) Tj ET
+0.796 0.835 0.882 RG 0.60 w 46.00 682.00 m 566.00 682.00 l S
+BT /F1 9.2 Tf 0.122 0.161 0.216 rg 1 0 0 1 46.00 669.00 Tm (Enterprise and AI Solutions Architect with 8 years of experience bridging modern cloud infrastructure, regulated government) Tj ET
+BT /F1 9.2 Tf 0.122 0.161 0.216 rg 1 0 0 1 46.00 656.20 Tm (workloads, and practical generative AI patterns \(RAG, vector search, LLM guardrails\). Strong communicator skilled at aligning) Tj ET
+BT /F1 9.2 Tf 0.122 0.161 0.216 rg 1 0 0 1 46.00 643.40 Tm (architecture with business, privacy, and compliance objectives.) Tj ET
+BT /F2 9.5 Tf 0.118 0.227 0.373 rg 1 0 0 1 46.00 617.60 Tm (EXPERIENCE) Tj ET
+0.796 0.835 0.882 RG 0.60 w 46.00 613.60 m 566.00 613.60 l S
+BT /F2 9.8 Tf 0.067 0.094 0.153 rg 1 0 0 1 46.00 598.60 Tm (Lead Solutions Architect Ч Southern Civic Cloud) Tj ET
+BT /F3 8.6 Tf 0.278 0.333 0.412 rg 1 0 0 1 471.03 598.60 Tm (2022 Ц Present  |  Hybrid) Tj ET
+BT /F2 9.0 Tf 0.118 0.227 0.373 rg 1 0 0 1 48.00 585.60 Tm (Х) Tj ET
+BT /F1 9.0 Tf 0.122 0.161 0.216 rg 1 0 0 1 58.00 585.60 Tm (Architected an internal document-assistant platform using Retrieval-Augmented Generation \(RAG\), pgvector, and private) Tj ET
+BT /F1 9.0 Tf 0.122 0.161 0.216 rg 1 0 0 1 58.00 573.50 Tm (VPC-hosted LLMs across 450,000 policy documents with full citation traceability.) Tj ET
+BT /F2 9.0 Tf 0.118 0.227 0.373 rg 1 0 0 1 48.00 559.60 Tm (Х) Tj ET
+BT /F1 9.0 Tf 0.122 0.161 0.216 rg 1 0 0 1 58.00 559.60 Tm (Defined IRAP-aligned reference architectures on Azure and AWS covering private networking, SSO federation \(SAML/OIDC\),) Tj ET
+BT /F1 9.0 Tf 0.122 0.161 0.216 rg 1 0 0 1 58.00 547.50 Tm (DLP controls, and immutable audit trails.) Tj ET
+BT /F2 9.0 Tf 0.118 0.227 0.373 rg 1 0 0 1 48.00 533.60 Tm (Х) Tj ET
+BT /F1 9.0 Tf 0.122 0.161 0.216 rg 1 0 0 1 58.00 533.60 Tm (Partnered with delivery managers to sequence an 18-month legacy mainframe exit across six dependent agencies.) Tj ET
+BT /F2 9.8 Tf 0.067 0.094 0.153 rg 1 0 0 1 46.00 513.70 Tm (Senior Integration Architect Ч TransPacific Freight) Tj ET
+BT /F3 8.6 Tf 0.278 0.333 0.412 rg 1 0 0 1 478.67 513.70 Tm (2018 Ц 2022  |  On-site) Tj ET
+BT /F2 9.0 Tf 0.118 0.227 0.373 rg 1 0 0 1 48.00 500.70 Tm (Х) Tj ET
+BT /F1 9.0 Tf 0.122 0.161 0.216 rg 1 0 0 1 58.00 500.70 Tm (Designed an enterprise API hub connecting SAP ERP, customs gateways, and partner carrier portals using MuleSoft, Azure) Tj ET
+BT /F1 9.0 Tf 0.122 0.161 0.216 rg 1 0 0 1 58.00 488.60 Tm (API Management, and Service Bus.) Tj ET
+BT /F2 9.0 Tf 0.118 0.227 0.373 rg 1 0 0 1 48.00 474.70 Tm (Х) Tj ET
+BT /F1 9.0 Tf 0.122 0.161 0.216 rg 1 0 0 1 58.00 474.70 Tm (Reduced partner onboarding effort from six weeks to four days by introducing OpenAPI contracts and sandbox mock servers.) Tj ET
+BT /F2 9.5 Tf 0.118 0.227 0.373 rg 1 0 0 1 46.00 443.80 Tm (TECHNICAL SKILLS) Tj ET
+0.796 0.835 0.882 RG 0.60 w 46.00 439.80 m 566.00 439.80 l S
+BT /F2 9.0 Tf 0.067 0.094 0.153 rg 1 0 0 1 46.00 426.80 Tm (AI & Data: ) Tj ET
+BT /F1 9.0 Tf 0.122 0.161 0.216 rg 1 0 0 1 96.16 426.80 Tm (RAG Architecture, Vector Databases \(pgvector, Qdrant\), Embeddings, Python, SQL) Tj ET
+BT /F2 9.0 Tf 0.067 0.094 0.153 rg 1 0 0 1 46.00 412.80 Tm (Cloud: ) Tj ET
+BT /F1 9.0 Tf 0.122 0.161 0.216 rg 1 0 0 1 79.72 412.80 Tm (Azure \(OpenAI Service, AKS, APIM, Service Bus\), AWS \(Bedrock, VPC, ECS, S3\)) Tj ET
+BT /F2 9.0 Tf 0.067 0.094 0.153 rg 1 0 0 1 46.00 398.80 Tm (Security & Compliance: ) Tj ET
+BT /F1 9.0 Tf 0.122 0.161 0.216 rg 1 0 0 1 153.65 398.80 Tm (IRAP/ISM Concepts, SAML/OIDC, RBAC, Encryption/KMS, Data Governance) Tj ET
+BT /F2 9.0 Tf 0.067 0.094 0.153 rg 1 0 0 1 46.00 384.80 Tm (Modeling: ) Tj ET
+BT /F1 9.0 Tf 0.122 0.161 0.216 rg 1 0 0 1 93.96 384.80 Tm (C4 Diagrams, Mermaid, ArchiMate, OpenAPI, ADRs, Cost Estimation) Tj ET
+BT /F2 9.5 Tf 0.118 0.227 0.373 rg 1 0 0 1 46.00 357.80 Tm (EDUCATION) Tj ET
+0.796 0.835 0.882 RG 0.60 w 46.00 353.80 m 566.00 353.80 l S
+BT /F2 9.1 Tf 0.067 0.094 0.153 rg 1 0 0 1 46.00 340.80 Tm (Bachelor of Computer Systems Engineering) Tj ET
+BT /F1 9.1 Tf 0.122 0.161 0.216 rg 1 0 0 1 242.33 340.80 Tm ( Ч Australian National University) Tj ET
+BT /F3 8.6 Tf 0.278 0.333 0.412 rg 1 0 0 1 518.18 340.80 Tm (2014 Ц 2017) Tj ET
+BT /F2 9.5 Tf 0.118 0.227 0.373 rg 1 0 0 1 46.00 314.30 Tm (CERTIFICATIONS) Tj ET
+0.796 0.835 0.882 RG 0.60 w 46.00 310.30 m 566.00 310.30 l S
+BT /F2 9.0 Tf 0.118 0.227 0.373 rg 1 0 0 1 48.00 297.30 Tm (Х) Tj ET
+BT /F1 9.0 Tf 0.122 0.161 0.216 rg 1 0 0 1 58.00 297.30 Tm (Microsoft Certified: Azure Solutions Architect Expert \(2023\)) Tj ET
+BT /F2 9.0 Tf 0.118 0.227 0.373 rg 1 0 0 1 48.00 284.30 Tm (Х) Tj ET
+BT /F1 9.0 Tf 0.122 0.161 0.216 rg 1 0 0 1 58.00 284.30 Tm (Google Cloud Professional Cloud Architect \(2022\)) Tj ET
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 6 0 R >>
+endobj
+xref
+0 8
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000121 00000 n 
+0000000218 00000 n 
+0000000320 00000 n 
+0000000425 00000 n 
+0000005703 00000 n 
+trailer
+<< /Size 8 /Root 1 0 R >>
+startxref
+5849
+%%EOF
